@@ -1,0 +1,52 @@
+#+title: Review for November 2026
+#+created: 2026-12-02T22:23:53+0900
+#+series: Monthly reviews
+#+language: en
+#+draft: t
+
+[[/螢幕截圖_20261202_222729.png]]
+
+In other words, not going great.
+
+Taiwan has a 青壯世代心理支持方案 (mental health support system for 15-45 year olds) thing which gives three free counseling sessions for a given year (the government then reimburses the counseling provider), so I took advantage of that. It was quite helpful for at least somewhat stablizing my mood or maybe providing a bit of an anchor.
+
+Right now I'm looking at October in disbelief of how productive and free of worries I was (and I don't really think that counts as a hypomanic episode).
+
+To be honest, I've been looking at bridges and dangerous places, both consciously and not-quite consciously. I'm flip-flopping between wanting a future and wanting to finish things. It's not great.
+
+I've already done everything I need to do to allow for a continued future, booking counseling, booking a psychiatrist visit, working through /why/ I'm feeling the way I do to maybe find what I could do to improve things (not to avoid feeling what I'm feeling), etc., so there isn't anything else to do at this moment, but... yeah. Maybe writing about things helps.
+
+#+html: <hr>
+
+I (finally) graduated college in June, with the intention to stay in Kaohsiung and find work here. But I'm too scared to do anything. I know I consistently basically lose all motivation after a few months of being motivated at something, so I'm stuck where I am, not really doing anything apart from some drive-by open source contributions (which, of course, in the age of agents, is being replaced) and some translations.
+
+I have already asked my parents to extend my lease here in Kaohsiung for another 6 months (after extending for 4 years as I struggle to graduate), which… I'm fortunate enough to have parents who can financially support me, but not enough to be able to live with them long term without their refusal to accept my gender dysphoria triggering a depressive episode more severe than any episode that I've seen. So I feel stuck and I don't know what to do here.
+
+Realizing this, and the repercussions of the realization itself, has defined the past month.
+
+* My profiles
+
+My Twitter account is a mix of a million things because I don't really segment which account I post to, but usually it's complaining about things or reacting to things in English. This past month though I've ended up turning it into a full-on 闘病垢 mostly tweeting in Japanese since this way I'm far more free to vent about myself…
+
+On another note I made [[https://note.com/kisaragi_hiu][a note.com account]] where I intend to vent more about myself in Japanese.
+
+The main goal here is kind of to have a way to maybe receive feedback for what I usually just entirely keep to myself, which is also why I'm writing this. I think. I don't really know what I'm doing.
+
+* Open source contributions
+
+I made [[https://aur.archlinux.org/packages?K=flyin1501&SeB=m][several AUR packages]] in October and continued to update them. These are:
+
+- [[https://aur.archlinux.org/packages/frankenphp][frankenphp]], which has an up-to-date [[https://aur.archlinux.org/packages/frankenphp-bin][-bin package]], yet the built-from-source package was multiple years out of date (if I remember right) so I wanted to update it.
+- [[https://aur.archlinux.org/packages/watcher][watcher]], which frankenphp depends on but wasn't packaged
+- [[https://aur.archlinux.org/pkgbase/taigikeyboard][taigikeyboard]] packages (and a [[https://aur.archlinux.org/pkgbase/taigikeyboard-git][-git packager]]), because the upstream package is a monster that contains both the engines for fcitx5 and ibus and has no repository (so you're expected to =pacman -U= the package every update)
+
+For [[https://taigikeyboard.tw/][Taigi Keyboard]], I also have [[https://github.com/kisaragi-hiu/taigikeyboard-packaging][my own packages of it for Ubuntu, Fedora, and openSUSE]] for the same reason. And as much as I'm frustrated by the questionable upstream packages, I am extremely grateful for the project's existence. The developer, [[https://github.com/siansiansu][Bîn-hiân]], really did (and continues to do) an incredible job. I've wished for /someone/ to make a good and open source input method for Taiwanese, especially for desktop platforms, since mobile already had [[https://github.com/PhahTaigi][PhahTaigi]], while the input methods available for desktop all had some problems:
+
+- [[https://language.moe.gov.tw/material/info?m=a1c64194-23d9-433e-8782-8550080788d2][the Ministry of Education's input method]] is good, but not open source and not available for Linux
+- [[https://taigi.fhl.net/TaigiIME/][the FHL Taigi-Hakka IME]] is also fine, but also not open source and not available for Linux
+- the [[https://ithuan.tw/taigi#:~:text=意傳台文輸入法][Ithuan Taigi input method]] was good (and usable on Linux because it is fundamentally a [[https://rime.im/][RIME]] schema), but they discontinued it and it's also not really open source
+
+Taigi Keyboard being made has been truly incredible.
+
+* My own projects
+* Translations
